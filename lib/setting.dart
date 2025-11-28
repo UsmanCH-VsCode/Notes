@@ -35,7 +35,7 @@ class _SettingState extends State<Setting> {
             leading: Icon(Icons.dark_mode),
             title: Text("Dark Mode", style: TextStyle(fontSize: 18)),
             trailing: Switch(
-              value: themeProvider.themeMode == ThemeMode.dark,
+              value: themeProvider.themeMode == ThemeMode.dark, 
               onChanged: (value) {
                 themeProvider.toggleTheme(value);
               },
@@ -43,14 +43,14 @@ class _SettingState extends State<Setting> {
           ),
 
           // Example: Future option - Notifications
-          // ListTile(
-          //   leading: Icon(Icons.notifications),
-          //   title: Text("Notifications", style: TextStyle(fontSize: 18)),
-          //   trailing: Switch(
-          //     value: false,
-          //     onChanged: (value) {},
-          //   ),
-          // ),
+          ListTile(
+            leading: Icon(Icons.notifications),
+            title: Text("Notifications", style: TextStyle(fontSize: 18)),
+            trailing: Switch(
+              value: false,
+              onChanged: (value) {},
+            ),
+          ),
         ],
       ),
     );
